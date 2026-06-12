@@ -10,7 +10,7 @@ interface Task {
 
 type FilterType = 'all' | 'active' | 'completed';
 
-const API_BASE = 'http://localhost:3001';
+const API_BASE = 'https://todo-backend-2-sh14.onrender.com';
 
 export default function Home() {
   const [tasks, setTasks] = useState<Task[]>([]);
